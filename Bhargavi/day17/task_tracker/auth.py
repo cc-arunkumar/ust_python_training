@@ -2,12 +2,6 @@ from datetime import datetime, timedelta, timezone
 from jose import JWTError, jwt  # 'jose' library is used to create and verify JWT tokens
 from typing import Optional
 
-# The secret key used to encode and decode the JWT token. It's important to keep this key secure.
-SECRET_KEY = "UST-TaskTracker-Secret"
-# The algorithm used for encoding the JWT token (HS256 is a commonly used algorithm).
-ALGORITHM = "HS256"
-# The default expiration time for the JWT token (30 minutes).
-ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
 def create_access_token(subject: str, expires_delta: Optional[timedelta] = None):
 
