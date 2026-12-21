@@ -7,8 +7,8 @@ def get_connection():
     conn = pymysql.connect(
         host="localhost",       # Database host
         user="root",            # Database user
-        password="pass@word1",  # Database password
-        database="ust_asset_db" # Database name
+        password="  # Database password
+        database=" # Database name
     )
     print("DB Connection Established")
     return conn
