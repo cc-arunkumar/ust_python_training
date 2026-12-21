@@ -115,10 +115,7 @@ from datetime import datetime, timedelta  # For handling date and time
 import jwt  # For creating and verifying JSON Web Tokens (JWT)
 
 
-# Define constants for JWT authentication
-SECRET_KEY = "mysecretkey"  # Secret key to encode the JWT
-ALGORITHM = "HS256"  # The algorithm to be used for encoding/decoding the JWT
-ACCESS_TOKEN_EXPIRE_MINUTES = 60  # The expiration time for the access token (in minutes)
+
 
 from fastapi.security import OAuth2PasswordBearer  # Import OAuth2PasswordBearer for token-based authentication
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="auth/login")  # OAuth2PasswordBearer used to retrieve token from request
@@ -135,7 +132,7 @@ router = APIRouter()
 @router.post("/login", response_model=Token)
 def login(username: str, password: str):
     # Check if the credentials are valid
-    if username == "root" and password == "pass@word1":
+  
         # If valid, create the access token
         token = create_access_token(data={"sub": username})
         # Return the token with the token type 'bearer'
