@@ -184,9 +184,7 @@ def get_connection():
     return pymysql.connect(
         host="localhost",       # Database host
         user="root",            # Database username
-        password="pass@word1",  # Database password
-        database="employee_db"  # Database name
-    )
+        
 
 # Define the Employee model using Pydantic for data validation
 class Employee(BaseModel):
@@ -313,8 +311,5 @@ def delete_employee(employee_id: int):
 
 
 
-#output in database
-# 1	Bhargavi	Meena	sbharg@ust.com	HR	100000	2024-02-02
-# 3	Bhargavi	settipalli	sbhar@ust.com	HR	1000000	2024-02-02
-# 4	Bhargavi	ssttipalli	sbhargavi@ust.com	HR	10000000	2023-02-03
+
 						
