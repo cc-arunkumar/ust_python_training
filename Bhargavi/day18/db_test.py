@@ -5,10 +5,7 @@ from mysql.connector import Error  # Added to handle specific MySQL errors
 # This function establishes the connection to the MySQL database
 def get_connection():
     conn = mysql.connector.connect(
-        host="localhost",       # MySQL server host
-        user="root",            # MySQL user
-        password='pass@word1',  # MySQL password
-        database='ust_db'       # Database name
+            # Database name
     )
     return conn
 
